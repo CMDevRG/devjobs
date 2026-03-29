@@ -14,7 +14,7 @@ class DatabaseSeeder extends Seeder
      */
     public function run()
     {
-        $this->call(SalarioSeeder::class);
-        $this->call(CategoriaSeeder::class);
+        $this->call(SalarySeeder::class);
+        $this->call(CategorySeeder::class);
     }
 }

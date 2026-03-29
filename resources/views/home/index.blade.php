@@ -8,5 +8,5 @@
         </div>
     </div>
 
-    <livewire:home-vacantes/>
+    <livewire:home-vacancies/>
 </x-app-layout>
